@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Hey, I'm Lorenzo!
 
-<!--
-**LorenzoB18/LorenzoB18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-year student in the Grande École Program at **EPITECH**.
 
-Here are some ideas to get you started:
+💻 Passionate about computer science and new technologies, I am curious, motivated, and always eager to learn and develop new skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills & Technologies
+
+- **Programming Languages:** C, Python, HTML, CSS, JavaScript
+- **Tools:** Git, GitHub, Linux
+- **Libraries:** CSFML
+- **Knowledge:** Algorithms, data structures, system programming.
+
+## 🎯 Goals
+
+- Improve my programming and problem-solving skills.
+- Explore new technologies and programming languages.
+- Work on personal projects and challenging ideas.
+- Gain professional experience in the IT industry.
+
+## 📫 Contact
+
+- **LinkedIn:** [Lorenzo BERRETTI]
+- **E-MAIl:**   [lorenzo.berretti@epitech.eu]
+  
+
+---
+
+*"Always learning, always building."*
